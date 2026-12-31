@@ -1,3 +1,17 @@
+
+---
+This project has been archived in favor of the more advanced project **SatoshiTop**.
+Which allows for the same result to be achieved using the file-output mode described in the documentation here:
+
+https://github.com/st3b1t/SatoshiTop#capturing-the-screen
+---
+
+
+
+
+
+
+
 # SatoshiLog
 A collection of scripts to monitor your full node Bitcoin activity from the command line
 
